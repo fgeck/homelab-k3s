@@ -21,7 +21,7 @@ spec:
     spec:
       containers:
         - name: donetick
-          image: donetick/donetick:v0.1.89
+          image: donetick/donetick:v0.1.91
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 2021
