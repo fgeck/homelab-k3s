@@ -20,7 +20,7 @@ spec:
     spec:
       containers:
         - name: couchdb
-          image: couchdb:3.5.3
+          image: couchdb:3.5.4
           ports:
             - containerPort: 5984
           volumeMounts:
