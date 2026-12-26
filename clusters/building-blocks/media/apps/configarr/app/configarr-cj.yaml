@@ -14,7 +14,7 @@ spec:
         spec:
           containers:
             - name: configarr
-              image: ghcr.io/raydak-labs/configarr:1.44.2
+              image: ghcr.io/raydak-labs/configarr:1.44.3
               imagePullPolicy: Always
               tty: true # for color support
               resources:
